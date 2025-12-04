@@ -1,0 +1,50 @@
+/* --- PROJECT CARD STYLING --- */
+
+.project-card {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 22px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.project-card img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.project-card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.project-card p {
+  margin: 6px 0;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.project-card .budget {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.project-card button {
+  margin-top: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #888;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.project-card button:hover {
+  background: #e2e2e2;
+}
